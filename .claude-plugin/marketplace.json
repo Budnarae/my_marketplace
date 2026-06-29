@@ -9,7 +9,7 @@
       "source": {
         "source": "github",
         "repo": "budnarae/claude_bookmark_plugin",
-        "ref": "bookmark--v1.0.0"
+        "ref": "bookmark--v1.1.0"
       },
       "description": "Visual Studio Bookmark Studio 연동 — 코드베이스 북마크 자동 생성 및 관리"
     }
